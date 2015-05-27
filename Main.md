@@ -16,4 +16,12 @@ Translates concrete software deployments modeled by [CAML](https://github.com/al
 
 Provides a utils package to produce XML-specific types, such as _QName_.
 
-#### How to execute the transformations       
+#### How to execute the transformations
+
+##### Required Eclipse plugins
+
+* ATL, ATL EMFTVM, UML2 all of them can either be installed from the Eclipse marketplace or the update site of your Eclipse distribution. We recommend to use Eclipse Luna Modeling distribution.
+* CAML plugins which are located [here](https://github.com/alexander-bergmayr/caml/tree/master/eclipse-plugins)
+* TOSCA metamodel and API based on Ecore which is part this project   
+
+##### Project in your local workspace       
