@@ -2,8 +2,18 @@
 
 _caml2tosca_ aims at bridging the gap between [UML](http://www.omg.org/spec/UML/) and [TOSCA](http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.html). From an [UML](http://www.omg.org/spec/UML/) perspective this is beneficial because it allows the resource provisioning for [UML](http://www.omg.org/spec/UML/)-based deployments within an [UML](http://www.omg.org/spec/UML/) environment. At the same time, [TOSCA](http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.html)-based deployments can be considered in the light of [UML](http://www.omg.org/spec/UML/), thereby, gaining insights into the components manifested by deployed artifacts and how they are realized from a structural viewpoint. As the deployment viewpoint is provided by both languages, it favors its use in a mapping process. [CAML](https://github.com/alexander-bergmayr/caml) provides lightweight extensions to [UML](http://www.omg.org/spec/UML/)'s deployment language, which allows engineers in modeling cloud-based deployment topologies directly in [UML](http://www.omg.org/spec/UML/) and refine them towards a target cloud environment. As a result, we exploited [CAML](https://github.com/alexander-bergmayr/caml) as a bridge between [UML](http://www.omg.org/spec/UML/) and [TOSCA](http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.html).  
 
-### Automated translations between [UML](http://www.omg.org/spec/UML/) and [TOSCA](http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.html)
+### Automated translation between [UML](http://www.omg.org/spec/UML/) and [TOSCA](http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.html)
 
 #### caml2toscaTypes
 
-#### caml2toscaTemplates  
+Translates deployment types defined by [CAML](https://github.com/alexander-bergmayr/caml) into corresponding [TOSCA](http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.html) types.  
+
+#### caml2toscaTemplates
+
+Translates concrete software deployments modeled by [CAML](https://github.com/alexander-bergmayr/caml) into corresponding [TOSCA](http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.html) templates.
+
+#### caml2toscaUtil
+
+Provides helper operations to produce XML-specific type such as _QName_.
+
+#### How to execute the transformations       
