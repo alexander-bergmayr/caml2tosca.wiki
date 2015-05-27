@@ -14,6 +14,6 @@ Translates concrete software deployments modeled by [CAML](https://github.com/al
 
 #### caml2toscaUtil
 
-Provides helper operations to produce XML-specific type such as _QName_.
+Provides a utils package to produce XML-specific types, such as _QName_.
 
 #### How to execute the transformations       
