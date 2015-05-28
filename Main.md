@@ -21,7 +21,9 @@ Provides a utils package to produce XML-specific types, such as _QName_.
 ##### Required Eclipse plugins
 
 * ATL, ATL EMFTVM, UML2 all of them can either be installed from the Eclipse marketplace or the update site of your Eclipse distribution. We recommend to use Eclipse Luna Modeling distribution.
-* CAML plugins which are located [here](https://github.com/alexander-bergmayr/caml/tree/master/eclipse-plugins)
-* TOSCA metamodel and API based on Ecore which is part this project   
+* CAML plugins, which are located [here](https://github.com/alexander-bergmayr/caml/tree/master/eclipse-plugins).
+* _caml2tosca_ plugins, which can be found in this [directory](https://github.com/alexander-bergmayr/caml2tosca/tree/master/plugins).  
 
 ##### Project in your local workspace       
+
+Having installed all the required plugins you can run the _caml2toscaTemplates_ transformation on a [UML](http://www.omg.org/spec/UML/)/[CAML](https://github.com/alexander-bergmayr/caml)-based software deployment model. Make sure that you use the _Package Explorer_ view. Right click on your software deployment model and select _Run caml2tosca_. The produced [TOSCA](http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.html) template is serialized into the same directory as the original [CAML](https://github.com/alexander-bergmayr/caml) model. Probably you need to refresh the directory if it does not appear immediately. 
